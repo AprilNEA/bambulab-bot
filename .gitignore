@@ -1,0 +1,6 @@
+/target
+/bambulab-bot.toml
+bambulab-bot.db
+*.db-journal
+*.db-wal
+.env

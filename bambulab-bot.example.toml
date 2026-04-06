@@ -1,0 +1,18 @@
+# Bambu Lab cloud account (for cloud MQTT)
+cloud_email = "user@example.com"
+cloud_password = "your_password"
+cloud_region = "us"  # "us" or "cn"
+# cloud_token = ""   # alternative: use pre-obtained token instead of email/password
+
+# Pre-configured printers (auto-added on startup)
+[[printers]]
+name = "X1C-Workshop"
+serial = "01P00A000000001"
+mode = "cloud"
+
+# [[printers]]
+# name = "P1S-Office"
+# serial = "01S00C000000002"
+# mode = "lan"
+# ip = "192.168.1.100"
+# access_code = "12345678"
